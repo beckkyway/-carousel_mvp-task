@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #f3f6ff;
+    --bg-surface: #ffffff;
+    --bg-muted: #eef2ff;
+    --ink-900: #101733;
+    --ink-700: #3a4568;
+    --ink-500: #67749b;
+    --stroke-soft: #dbe3ff;
+    --brand-600: #3950ff;
+    --brand-500: #4a62ff;
+    --brand-100: #e8ecff;
+    --success-600: #0f766e;
+    --danger-600: #b91c1c;
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink-900);
+    background:
+      radial-gradient(1200px 600px at -10% -10%, #dfe5ff 0%, rgba(223, 229, 255, 0) 70%),
+      radial-gradient(900px 420px at 105% 10%, #d7fff4 0%, rgba(215, 255, 244, 0) 70%),
+      linear-gradient(180deg, #f7f9ff 0%, #eef2ff 100%);
+    font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+  }
+}
+
+body {
+  @apply antialiased;
+}
